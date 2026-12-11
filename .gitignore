@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Documents
+*.pdf
+*-ignore.md
+
+# Local benchmark output (tune.py --out runs/...)
+runs/
+
+# Secrets
+.env
